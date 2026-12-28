@@ -1,0 +1,11 @@
+# Copy to `terraform.tfvars` and replace with your own sandbox GCP project ID.
+# Never commit real project IDs or secrets to public GitHub repositories.
+project_id                = "your-sandbox-gcp-project-id"
+region                    = "us-central1"
+environment               = "dev"
+service_name              = "novacart-order-ops-agent"
+container_image           = "us-central1-docker.pkg.dev/your-sandbox-gcp-project-id/novacart-agents/order-ops-agent:latest"
+model_fast                = "gemini-2.5-flash"
+model_reasoning           = "gemini-2.5-pro"
+hitl_refund_threshold_usd = 100
+enable_cloud_sql          = true
