@@ -419,7 +419,11 @@ class OperationalStore:
             )
             if new_status:
                 conn.execute(
-                    "UPDATE orders SET existing_refund_usd = ?, order_status = ? WHERE order_id = ?",
+                    """
+                    UPDATE orders
+                    SET existing_refund_usd = ?, order_status = ?
+                    WHERE order_id = ?
+                    """,
                     (new_refunded, new_status, order_id),
                 )
             else:
